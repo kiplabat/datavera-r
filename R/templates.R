@@ -7,7 +7,9 @@
 #' @description
 #' Copies the fully commented submission template script to a location of
 #' your choice. The template covers every field, chart type, table option,
-#' asset type, and lifecycle command available in v0.6.0.
+#' asset type, and lifecycle command available in v0.6.0, plus the platform's
+#' chart-styling conventions (transparent backgrounds, legend placement,
+#' axis formatting) so charts render correctly on the site.
 #'
 #' @param dest `character(1)` or `NULL`. Destination path for the copied file.
 #'   Defaults to `datavera_submission_template_v0.6.0.R` in the current
@@ -33,7 +35,7 @@ dv_template <- function(dest = NULL) {
   if (!nzchar(src)) {
     rlang::abort(c(
       "Template file not found inside the datavera package.",
-      "i" = "Re-install: install.packages('datavera-r-0.6.0.tar.gz', repos = NULL, type = 'source')"
+      "i" = "Re-install: remotes::install_github('kiplabat/datavera-r')"
     ))
   }
   if (is.null(dest)) {
