@@ -1,0 +1,51 @@
+Package: datavera
+Title: Submit and Manage Datasets on the Datavera Platform
+Version: 0.6.0
+Authors@R:
+    person("Datavera", "Team",
+           email = "dev@datavera.io",
+           role  = c("aut", "cre"),
+           comment = c(ORCID = ""))
+Description: A client library for the Datavera data visualisation platform
+    <https://datavera.io>. Provides functions to authenticate, build chart
+    objects from common R visualisation libraries (plotly, ggplot2, ggiraph,
+    htmlwidgets), compose dataset submissions against schema v2.1, validate
+    locally, and manage the full submission lifecycle. Supports six content
+    types (charts, tables, maps, images, animations, narrative panels) and
+    two live-data modes: snapshot charts fetched from live API endpoints at
+    submission time, and streaming chart configurations that the Datavera
+    platform keeps updated in real time. Schema v2.1 introduces
+    renderer_family as a required per-chart binding rendering contract,
+    open tag taxonomy, globally expanded currency support, and relaxed
+    field limits with advisory soft thresholds.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+URL: https://datavera.io, https://github.com/kiplabat/datavera-r
+BugReports: https://github.com/kiplabat/datavera-r/issues
+Depends: R (>= 4.0.0)
+Imports:
+    httr2 (>= 1.0.0),
+    jsonlite (>= 1.8.0),
+    cli (>= 3.6.0),
+    rlang (>= 1.1.0),
+    glue (>= 1.6.0),
+    fs (>= 1.6.0),
+    checkmate (>= 2.2.0),
+    curl (>= 5.0.0),
+    purrr (>= 1.0.0)
+Suggests:
+    plotly (>= 4.10.0),
+    ggplot2 (>= 3.4.0),
+    htmlwidgets (>= 1.6.0),
+    ggiraph (>= 0.8.0),
+    DT (>= 0.28),
+    reactable (>= 0.4.0),
+    gt (>= 0.9.0),
+    leaflet (>= 2.1.0),
+    gganimate (>= 1.0.8),
+    testthat (>= 3.0.0),
+    withr (>= 2.5.0)
+Config/testthat/edition: 3
+NeedsCompilation: no
